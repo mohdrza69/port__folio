@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohd Raza — Frontend Web Developer & BCA Student. Building responsive and user-friendly web experiences." />
+  <title>Mohd Raza — Frontend Developer</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==============================
+       NAVBAR
+       ============================== -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo">MR<span>.</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ==============================
+       HERO
+       ============================== -->
+  <section id="hero">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="hero-badge">
+          Available for internships &amp; freelance
+        </div>
+
+        <h1 class="hero-name">
+          Mohd<br>Raza<span>.</span>
+        </h1>
+
+        <p class="hero-role">
+          <span id="typed-text"></span><span class="cursor"></span>
+        </p>
+
+        <p class="hero-tagline">
+          Building responsive and user-friendly web experiences —
+          from pixel-perfect UI to production-ready deployments.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            View Projects
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Contact Me
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <button class="hero-scroll" id="heroScroll" aria-label="Scroll down">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+      scroll
+    </button>
+  </section>
+
+  <!-- ==============================
+       ABOUT
+       ============================== -->
+  <section id="about">
+    <div class="container">
+
+      <!-- Visual Column -->
+      <div class="about-visual reveal">
+        <div class="about-card">
+          <div class="about-avatar">MR</div>
+          <h3>Mohd Raza</h3>
+          <p class="role-tag">Frontend Web Developer</p>
+          <p style="color:var(--muted);font-size:.9rem;">
+            📍 New Delhi, India &nbsp;·&nbsp; 🎓 BCA @ IGNOU
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number">4+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">3</div>
+              <div class="stat-label">Live Deployments</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">2+</div>
+              <div class="stat-label">Years Learning</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">∞</div>
+              <div class="stat-label">Curiosity</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text Column -->
+      <div class="about-text reveal reveal-delay-2">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Turning ideas into<br>real web experiences</h2>
+
+        <p>
+          I'm a frontend-focused BCA student at IGNOU with hands-on experience
+          building and deploying <strong>4+ responsive web applications</strong> from
+          scratch — concept to Vercel.
+        </p>
+        <p>
+          I specialise in writing clean HTML5, CSS3, and JavaScript while developing
+          a strong foundation in Core Java, OOP, MySQL, and Git workflows.
+        </p>
+        <p>
+          Currently levelling up with Node.js, REST APIs, and React.js — working
+          towards building full-stack applications and contributing to real-world products.
+        </p>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <div class="highlight-dot"></div>
+            Frontend-first approach: mobile-first, pixel-perfect, cross-device
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-dot"></div>
+            End-to-end shipping: design → code → GitHub → Vercel
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-dot"></div>
+            Academic excellence: JSP + MySQL exam systems, Java OOP projects
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-dot"></div>
+            Currently learning: Node.js · REST APIs · React.js
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==============================
+       SKILLS
+       ============================== -->
+  <section id="skills">
+    <div class="container">
+
+      <div class="skills-header reveal">
+        <span class="section-label">Technical Stack</span>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+        <p class="section-sub">A growing toolkit — built through real projects, not just tutorials.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-category reveal reveal-delay-1">
+          <div class="skill-cat-icon">🌐</div>
+          <div class="skill-cat-title">Languages</div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal reveal-delay-2">
+          <div class="skill-cat-icon">🎨</div>
+          <div class="skill-cat-title">Frontend</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Flexbox</span>
+            <span class="skill-tag">CSS Grid</span>
+            <span class="skill-tag">Animations</span>
+            <span class="skill-tag">DOM Manipulation</span>
+            <span class="skill-tag">Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal reveal-delay-3">
+          <div class="skill-cat-icon">🛠️</div>
+          <div class="skill-cat-title">Tools &amp; Platforms</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">IntelliJ IDEA</span>
+            <span class="skill-tag">Vercel</span>
+            <span class="skill-tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal reveal-delay-4">
+          <div class="skill-cat-icon">🧠</div>
+          <div class="skill-cat-title">Concepts</div>
+          <div class="skill-tags">
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">DSA (Java)</span>
+            <span class="skill-tag">MVC Architecture</span>
+            <span class="skill-tag">CRUD Operations</span>
+            <span class="skill-tag">REST APIs (learning)</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       PROJECTS
+       ============================== -->
+  <section id="projects">
+    <div class="container">
+
+      <div class="projects-header reveal">
+        <span class="section-label">Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-sub">
+          Every project built end-to-end — from idea to deployed product.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Featured: Raza Retail -->
+        <div class="project-card featured reveal">
+          <div class="featured-visual">🛒</div>
+          <div class="featured-content">
+            <div class="featured-badge">✦ Featured Project</div>
+            <div class="project-number">01 / E-Commerce</div>
+            <h3 class="project-title">Raza Retail — Full-Stack E-Commerce Website</h3>
+            <p class="project-desc">
+              Production-ready e-commerce platform featuring 6 product categories,
+              dynamic search, add-to-cart functionality with a sliding drawer, live order
+              checkout flow, product modals, WhatsApp chat integration, and a customer
+              testimonials section. Fully responsive across all screen sizes.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">HTML5</span>
+              <span class="stack-tag">CSS3</span>
+              <span class="stack-tag">JavaScript</span>
+              <span class="stack-tag">Vercel</span>
+            </div>
+            <div class="project-links">
+              <a href="https://retailshop-nine.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                🔗 Live Demo
+              </a>
+              <a href="https://github.com/mohdrza69" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- GrowX Agency -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-number">02 / Business Website</div>
+          <h3 class="project-title">GrowX Agency — Digital Agency Website</h3>
+          <p class="project-desc">
+            Fully responsive 8-section business website with navbar, hero, services
+            grid, portfolio showcase, testimonials, contact form, and scroll-to-top.
+            Features a JS-powered dark mode toggle with seamless theme switching —
+            no page reload. Deployed via GitHub CI/CD on Vercel.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span>
+            <span class="stack-tag">CSS3</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Dark Mode</span>
+          </div>
+          <div class="project-links">
+            <a href="https://businesss-three.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              🔗 Live Demo
+            </a>
+            <a href="https://github.com/mohdrza69" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Startup Landing Page -->
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-number">03 / Landing Page</div>
+          <h3 class="project-title">Startup. — Responsive Landing Page</h3>
+          <p class="project-desc">
+            Pixel-perfect startup landing page with mobile-first layout, a 3-card
+            features grid, CTA section, and footer. Achieved full cross-device
+            responsiveness using pure Flexbox and media queries. Clean, fast,
+            and lightweight — zero JavaScript.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span>
+            <span class="stack-tag">CSS3</span>
+            <span class="stack-tag">Flexbox</span>
+            <span class="stack-tag">Media Queries</span>
+          </div>
+          <div class="project-links">
+            <a href="https://responsivewebsite-sepia.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              🔗 Live Demo
+            </a>
+            <a href="https://github.com/mohdrza69" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Java Console Apps -->
+        <div class="project-card reveal reveal-delay-3">
+          <div class="project-number">04 / Java</div>
+          <h3 class="project-title">Java Console Applications</h3>
+          <p class="project-desc">
+            A collection of 3+ console applications — Calculator, Student Management
+            System, and Number Guessing Game — demonstrating solid Object-Oriented
+            Programming, exception handling, modular class design, and clean code
+            architecture in Core Java.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Core Java</span>
+            <span class="stack-tag">OOP</span>
+            <span class="stack-tag">Exception Handling</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/mohdrza69" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       EDUCATION
+       ============================== -->
+  <section id="education">
+    <div class="container">
+
+      <div class="reveal" style="text-align:center;">
+        <span class="section-label" style="justify-content:center;">
+          <span style="display:block;width:28px;height:2px;background:var(--accent)"></span>
+          Education
+          <span style="display:block;width:28px;height:2px;background:var(--accent)"></span>
+        </span>
+        <h2 class="section-title">Academic Background</h2>
+        <p class="section-sub" style="margin:0 auto;">
+          Combining formal education with self-driven project-based learning.
+        </p>
+      </div>
+
+      <div class="edu-timeline">
+
+        <div class="edu-item reveal reveal-delay-1">
+          <div class="edu-dot">🎓</div>
+          <div class="edu-body">
+            <div class="edu-period">2023 – Present</div>
+            <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
+            <div class="edu-institution">Indira Gandhi National Open University (IGNOU) — New Delhi, India</div>
+            <div class="edu-courses">
+              <span class="course-tag">Web Programming (BCS-053)</span>
+              <span class="course-tag">Java &amp; OOP</span>
+              <span class="course-tag">Data Structures</span>
+              <span class="course-tag">Database Management</span>
+              <span class="course-tag">MVC Architecture</span>
+              <span class="course-tag">JSP &amp; MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-item reveal reveal-delay-2">
+          <div class="edu-dot">🏆</div>
+          <div class="edu-body">
+            <div class="edu-period">Academic Project — 2025</div>
+            <div class="edu-degree">Student Examination System</div>
+            <div class="edu-institution">BCS-053 Web Programming Assignment (IGNOU BCA Semester IV)</div>
+            <div class="edu-courses">
+              <span class="course-tag">JSP</span>
+              <span class="course-tag">MySQL Integration</span>
+              <span class="course-tag">JDBC</span>
+              <span class="course-tag">HTML/CSS Forms</span>
+              <span class="course-tag">WAP/WML</span>
+              <span class="course-tag">XML with DTD</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       CONTACT
+       ============================== -->
+  <section id="contact">
+    <div class="container">
+
+      <!-- Left: Info -->
+      <div class="contact-info">
+        <span class="section-label">Get in Touch</span>
+        <h2>Let's build something<br><span style="color:var(--accent)">great together</span></h2>
+        <p>
+          Looking for an internship or freelance opportunity. If you have a project
+          in mind or just want to connect — my inbox is always open.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:mohdraza0445@gmail.com" class="contact-link">
+            <div class="contact-link-icon">📧</div>
+            mohdraza0445@gmail.com
+          </a>
+          <a href="tel:+919058375121" class="contact-link">
+            <div class="contact-link-icon">📱</div>
+            +91 90583 75121
+          </a>
+          <a href="https://github.com/mohdrza69" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-link-icon">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.26-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.38.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+            </div>
+            github.com/mohdrza69
+          </a>
+          <a href="https://linkedin.com/in/mohd-raza-88993337b" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-link-icon">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 11.001-4.14 2.07 2.07 0 01-.001 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z"/></svg>
+            </div>
+            linkedin.com/in/mohd-raza
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-wrap reveal reveal-delay-2">
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="name">Your Name</label>
+            <input class="form-input" type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Message</label>
+            <textarea class="form-textarea" id="message" name="message" placeholder="Hi Raza, I'd love to work with you on…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            Send Message ✉️
+          </button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <p style="font-size:2rem;margin-bottom:12px;">🎉</p>
+          <p>Message sent! I'll get back to you soon.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==============================
+       FOOTER
+       ============================== -->
+  <footer>
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © 2025 <span>Mohd Raza</span>. Crafted with ☕ &amp; CSS variables.
+      </p>
+      <div class="footer-socials">
+        <a href="mailto:mohdraza0445@gmail.com" class="social-link" title="Email">📧</a>
+        <a href="https://github.com/mohdrza69" target="_blank" rel="noopener" class="social-link" title="GitHub">
+          <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.26-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.38.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/mohd-raza-88993337b" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+          <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 11.001-4.14 2.07 2.07 0 01-.001 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top -->
+  <button id="scrollTop" aria-label="Back to top">
+    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/>
+    </svg>
+  </button>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+</body>
+</html>
